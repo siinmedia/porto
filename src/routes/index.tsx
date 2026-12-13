@@ -185,6 +185,8 @@ function Index() {
               <MessageSquare className="float-left mr-1 mt-0.5 size-4 text-primary" aria-hidden="true" />
               <strong>Mari Bekerja Sama!</strong>
               <ClassicLink href="mailto:kingangger16@gmail.com">Hubungi untuk proyek Anda</ClassicLink>.
+              <br />
+              <ClassicLink href="/resume-angger-aji.pdf">Unduh Resume PDF</ClassicLink>
             </div>
           </div>
 
